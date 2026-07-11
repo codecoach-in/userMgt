@@ -1,0 +1,12 @@
+{
+  "name": "usermgt",
+  "version": "1.0.0",
+  "description": "capstone project for user management, to cover crud and other advance features",
+  "license": "ISC",
+  "author": "Sandeep S Kunwar",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
